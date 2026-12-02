@@ -1,0 +1,14 @@
+# Never commit real documents - they may contain personal data
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
